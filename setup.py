@@ -7,7 +7,7 @@ short_description = "antiSMASH web service job cleanup script"
 long_description = open('README.md').read()
 
 install_requires = [
-    'antismash-models >= 0.1.9',
+    'antismash-models >= 0.2.0',
     'redis',
 ]
 
@@ -68,4 +68,3 @@ setup(
         'testing': tests_require,
     },
 )
-
